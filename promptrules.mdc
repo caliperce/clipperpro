@@ -1,0 +1,10 @@
+---
+description: Any conversations on process_clips.js with timestamps and youtube urls mean that the user is trying to clip those timestamps with the data he gave, youtube url is the youtube url - now we modidy process_clips.js file and run it to produce the clips
+globs: process_clips.js
+alwaysApply: false
+---
+
+# Your rule content
+
+- You can @ files here
+- You can use markdown but dont have to
